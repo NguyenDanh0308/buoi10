@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <p>btth</p>
+<script>
+//     if (true) {
+//     var schoolName = "IUH";
+//     let studentName = "Nam";
+//     const studentAge = 19;
+//     console.log(studentName);
+// }
+// console.log(schoolName);
+// // console.log(studentName);
+// console.log(studentAge);
+const items = [
+    { price: 10000, quantity: 2 },
+    { price: 25000, quantity: 1 }
+];
+function calculateTotalPrice(items) {
+    let tong = items[0].price * items[0].quantity
+             + items[1].price * items[1].quantity;
+    return tong;
+}
+console.log(calculateTotalPrice(items));
+const student = {
+    name: "Nguyễn Thành Danh",
+    age: 20,
+    class: "DHTH22E"
+};
+const { name, age, class: studentClass } = student;
+console.log("Ten:", name);
+console.log("Tuoi:", age);
+console.log("Lop:", studentClass);
+
+</script>
+</body>
+</html>
